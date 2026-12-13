@@ -2,7 +2,7 @@
 
 [日本語版 (Japanese)](README.ja.md)
 
-Questions and feedback: [plana-in-pie@muse.ai](mailto:plana-in-pie@muse.ai)
+Questions and feedback: [ plana.in.pie@gmail.com](mailto: plana.in.pie@gmail.com)
 
 ## Background: penguin has no swap
 
